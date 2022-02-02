@@ -61,7 +61,7 @@ Embedded gcov includes scripts to use the freely available tool "lcov" (https://
 
 View the results with any web browser.
 
-### Typical usage example:
+### Typical usage example
 Assumes your .gcno files are in ../objs and you used the serial hexdump output to get file ../test01_serial_log_file.txt
 
     ./lcov_baseline.sh
